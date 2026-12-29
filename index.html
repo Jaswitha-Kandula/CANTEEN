@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RUCHICAN | Campus Canteen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="particles-js"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home"><span class="brand-mark">R</span><span>RUCHI<span class="brand-accent">CAN</span><small>Campus Canteen</small></span></a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="cart-pill" href="#cart">🛒 Cart <span id="cart-count">0</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">GOOD FOOD · GOOD MOOD · GOOD CAMPUS</p>
+        <h1>Welcome to <span>RUCHICAN</span></h1>
+        <h2><span id="typed-text"></span></h2>
+        <p class="hero-copy">Freshly prepared favourites, campus-friendly prices, and a little happiness in every bite.</p>
+        <a class="primary-btn" href="#menu">Explore the menu <span>→</span></a>
+        <div class="hero-note"><span class="live-dot"></span> Made for hungry minds at RGUKT</div>
+      </div>
+      <div class="hero-photo">
+        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1100&q=85" alt="Colourful fresh meal bowl">
+        <div class="photo-label">A taste of happiness <span>✦</span></div>
+      </div>
+    </section>
+
+    <section class="menu-section section-wrap" id="menu">
+      <div class="section-heading">
+        <div><p class="eyebrow">MADE WITH CARE</p><h2>Our <span>Food Menu</span></h2></div>
+        <p>Choose your cravings and add them to your cart.</p>
+      </div>
+      <div class="filter-row">
+        <button class="filter-btn active" data-filter="all">All items</button>
+        <button class="filter-btn" data-filter="meals">Meals</button>
+        <button class="filter-btn" data-filter="snacks">Snacks</button>
+        <button class="filter-btn" data-filter="drinks">Drinks</button>
+      </div>
+      <div class="food-grid" id="food-grid">
+        <article class="food-card" data-category="meals" data-tilt>
+          <div class="food-image"><img src="https://images.unsplash.com/photo-1563379091339-03246963d96c?auto=format&fit=crop&w=700&q=85" alt="Chicken biryani"></div>
+          <div class="food-info"><span class="food-tag">BESTSELLER</span><h3>Chicken Biryani</h3><p>Flavourful rice with aromatic spices.</p><div class="food-bottom"><strong>₹150</strong><button class="add-btn" data-id="biryani">Add +</button></div></div>
+        </article>
+        <article class="food-card" data-category="meals" data-tilt>
+          <div class="food-image"><img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=700&q=85" alt="Vegetable fried rice"></div>
+          <div class="food-info"><span class="food-tag">CAMPUS FAVOURITE</span><h3>Veg Fried Rice</h3><p>Wok-tossed rice with fresh vegetables.</p><div class="food-bottom"><strong>₹80</strong><button class="add-btn" data-id="friedrice">Add +</button></div></div>
+        </article>
+        <article class="food-card" data-category="snacks" data-tilt>
+          <div class="food-image"><img src="https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=700&q=85" alt="Masala dosa"></div>
+          <div class="food-info"><span class="food-tag">CRISPY & HOT</span><h3>Masala Dosa</h3><p>Golden dosa with potato masala.</p><div class="food-bottom"><strong>₹60</strong><button class="add-btn" data-id="dosa">Add +</button></div></div>
+        </article>
+        <article class="food-card" data-category="snacks" data-tilt>
+          <div class="food-image"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=85" alt="Samosas"></div>
+          <div class="food-info"><span class="food-tag">TEA-TIME PICK</span><h3>Samosa (2 pcs)</h3><p>Crunchy pastry with spiced filling.</p><div class="food-bottom"><strong>₹30</strong><button class="add-btn" data-id="samosa">Add +</button></div></div>
+        </article>
+        <article class="food-card" data-category="meals" data-tilt>
+          <div class="food-image"><img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=85" alt="South Indian thali"></div>
+          <div class="food-info"><span class="food-tag">HOMELY MEAL</span><h3>South Indian Meals</h3><p>A comforting traditional meal plate.</p><div class="food-bottom"><strong>₹100</strong><button class="add-btn" data-id="meals">Add +</button></div></div>
+        </article>
+        <article class="food-card" data-category="drinks" data-tilt>
+          <div class="food-image"><img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=700&q=85" alt="Fresh fruit drink"></div>
+          <div class="food-info"><span class="food-tag">REFRESH YOURSELF</span><h3>Fresh Lime Soda</h3><p>A cool, refreshing citrus drink.</p><div class="food-bottom"><strong>₹35</strong><button class="add-btn" data-id="lime">Add +</button></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="order-section section-wrap" id="cart">
+      <div class="section-heading"><div><p class="eyebrow">YOUR SELECTION</p><h2>Your <span>Order</span></h2></div><p>Review your items before placing the order.</p></div>
+      <div class="cart-layout">
+        <div class="cart-panel"><div class="cart-title"><h3>Cart items</h3><button id="clear-cart" class="text-btn">Clear cart</button></div><div id="cart-items"><p class="empty-cart">Your cart is empty. Add something delicious!</p></div></div>
+        <aside class="bill-panel">
+          <h3>Bill summary</h3>
+          <div class="bill-line"><span>Subtotal</span><strong id="subtotal">₹0</strong></div>
+          <div class="bill-line"><span>GST (5%)</span><strong id="gst">₹0</strong></div>
+          <div class="bill-line"><span>Student discount (5%)</span><strong id="discount">−₹0</strong></div>
+          <div class="bill-total"><span>Total</span><strong id="total">₹0</strong></div>
+          <button id="checkout-btn" class="checkout-btn">Confirm order</button>
+          <p class="bill-footnote">Demo ordering system for WT Lab Task 03.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="about-band" id="about"><div class="section-wrap about-inner"><div><p class="eyebrow">A LITTLE ABOUT US</p><h2>Good food brings<br><span>everyone together.</span></h2></div><p>RUCHICAN is a student-friendly campus canteen concept created to make ordering simple and enjoyable. Pick a favourite, check your bill, and place your demo order in just a few clicks.</p></div></section>
+  </main>
+  <footer><a class="footer-brand" href="#home">RUCHICAN</a><p>Made with ♥ for the campus community</p><span>© 2026 RUCHICAN Campus Canteen</span></footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
